@@ -5,6 +5,7 @@
   import { TabsModule } from 'ngx-bootstrap/tabs';
   import { NgxGalleryModule } from '@kolkov/ngx-gallery';
   import { NgxSpinnerModule } from "ngx-spinner";
+import { FileUploadModule } from 'ng2-file-upload';
 
 
 
@@ -20,13 +21,15 @@
       NgxGalleryModule,
       NgxSpinnerModule.forRoot({
         type: 'line-scale-party',
-      })
+      }),
+      FileUploadModule
     ],
     exports: [
       BsDropdownModule,
       ToastrModule,
       TabsModule,
       NgxGalleryModule,
+      FileUploadModule
       
     ]
   })
