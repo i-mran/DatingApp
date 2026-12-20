@@ -1,0 +1,10 @@
+<div class="mb-3">
+  <label for="datePicker" class="form-label">{{ label }}</label>
+  <input type="text" [class.is-invalid]="control.invalid && control.touched"
+  class="form-control" [formControl]="control" placeholder={{label}} bsDatepicker
+  [bsConfig]="bsConfig" [maxDate]="maxDate">
+  
+  <div *ngIf="control.errors?.['required']" class="invalid-feedback">
+    {{ label }} is required
+  </div>
+</div>

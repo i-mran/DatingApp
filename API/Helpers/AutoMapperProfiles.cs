@@ -15,6 +15,7 @@ public class AutoMapperProfiles:Profile
         .ForMember(dest=>dest.Age,opt=>opt.MapFrom(src=>src.DateOfBirth.CalculateAge()));
         CreateMap<Photos,PhotosDto>();
         CreateMap<MemberUpdateDto,AppUser>();
+        CreateMap<RegisterDto,AppUser>();
 
     }
 }
